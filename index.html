@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Firidun Hesanli — Full-Stack Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <span class="logo">FH</span>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" aria-label="Toggle dark and light theme">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="container">
+      <h1>Firidun Hesanli</h1>
+      <p class="tagline">Full-stack developer building web apps with React, C#, and SQL.</p>
+    </section>
+
+    <section id="about" class="container">
+      <h2>About</h2>
+      <p>
+        I build full-stack web applications end to end — ASP.NET Core APIs backed by
+        SQL Server or PostgreSQL, paired with React front ends. My recent work spans
+        a self-hosted lost-and-found platform, an internal B2B product catalogue, and
+        a project-tracking panel for developer and company assignments.
+      </p>
+    </section>
+
+    <section id="projects" class="container">
+      <h2>Projects</h2>
+      <div class="project-grid">
+
+        <article class="project-card">
+          <img src="https://placehold.co/400x220?text=ItemNest" alt="ItemNest lost and found platform screenshot placeholder">
+          <h3>ItemNest — Lost &amp; Found Platform</h3>
+          <p>Lost-and-found platform matching reported lost items with found items in real time. JWT + Google OAuth login, role-based access control, EN/AZ bilingual UI. Self-hosted on a cloud VM via Docker.</p>
+          <ul class="tech-tags">
+            <li>ASP.NET Core 9</li>
+            <li>React / TS</li>
+            <li>Vite</li>
+            <li>Tailwind</li>
+            <li>PostgreSQL</li>
+            <li>Docker</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <img src="https://placehold.co/400x220?text=Product+Catalogue" alt="Product catalogue application screenshot placeholder">
+          <h3>Product Catalogue</h3>
+          <p>Azerbaijani-language B2B product catalogue with search by category, brand, name, and item code. Built for Azersun Holding.</p>
+          <ul class="tech-tags">
+            <li>ASP.NET Core 9</li>
+            <li>Dapper</li>
+            <li>React 19</li>
+            <li>TypeScript</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <img src="https://placehold.co/400x220?text=Project+Panel" alt="Project panel dashboard screenshot placeholder">
+          <h3>Project Panel</h3>
+          <p>Internal tracker for projects, developers, and companies, with a developer assignment panel and dashboard. Built for Azersun Holding.</p>
+          <ul class="tech-tags">
+            <li>ASP.NET Core 9</li>
+            <li>EF Core 9</li>
+            <li>React 19</li>
+            <li>SQL Server</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="skills" class="container">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>C# / .NET</li>
+        <li>ASP.NET Core</li>
+        <li>React / TypeScript</li>
+        <li>SQL Server / PostgreSQL</li>
+        <li>Entity Framework Core / Dapper</li>
+        <li>Docker</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="container">
+      <h2>Contact</h2>
+      <p>Reach me at <a href="mailto:firidunhesenli112@gmail.com">firidunhesenli112@gmail.com</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Firidun Hesanli. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
